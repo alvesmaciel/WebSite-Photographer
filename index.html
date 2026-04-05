@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GJFoto&Filmes.com.br</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="images/favicon/favicon.ico">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ===================== PRELOADER ===================== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">
+                <img src="images/Logo White.png" alt="Lumina" class="logo logo--preloader" />
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-fill"></div>
+            </div>
+            <div class="preloader-counter">0%</div>
+        </div>
+    </div>
+
+    <!-- ===================== CURSOR ===================== -->
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <!-- ===================== NAVEGAÇÃO ===================== -->
+    <nav id="nav">
+        <a href="#hero" class="nav-logo" aria-label="Início">
+            <img src="images/Logo White.png" alt="Lumina" class="logo logo--nav" />
+        </a>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link">Início</a>
+            <a href="#about" class="nav-link">Sobre</a>
+            <a href="#gallery" class="nav-link">Galeria</a>
+            <a href="#albums" class="nav-link">Álbuns</a>
+            <a href="#contact" class="nav-link">Contato</a>
+        </div>
+        <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ===================== MENU MOBILE ===================== -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <a href="#hero" class="mobile-logo-link">
+            <img src="images/Logo White.png" alt="Lumina" class="logo logo--mobile" />
+        </a>
+        <a href="#hero" class="mobile-link">Início</a>
+        <a href="#about" class="mobile-link">Sobre</a>
+        <a href="#gallery" class="mobile-link">Galeria</a>
+        <a href="#albums" class="mobile-link">Álbuns</a>
+        <a href="#contact" class="mobile-link">Contato</a>
+    </div>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero">
+        <div class="hero-bg">
+            <img src="https://picsum.photos/1920/1080?grayscale&random=10" alt="" class="hero-img" id="heroImg" />
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-tagline reveal-up">Fotografia de Autor</p>
+            <h1 class="hero-title">
+                <span class="reveal-up" style="--d:0.1s">A luz que</span>
+                <em class="reveal-up" style="--d:0.25s">transforma</em>
+                <span class="reveal-up" style="--d:0.4s">o instante</span>
+            </h1>
+            <a href="#gallery" class="hero-cta reveal-up" style="--d:0.6s">
+                <span>Ver portfólio</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+        <div class="hero-counter">
+            <span id="heroImgIndex">01</span>
+            <span class="hero-counter-sep">/</span>
+            <span>05</span>
+        </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section id="about">
+        <div class="about-grid">
+            <div class="about-img-wrap">
+                <div class="about-img-frame">
+                    <img src="images/Foto 1.jpeg" alt="Fotógrafo" class="about-img parallax-img" />
+                </div>
+                <div class="about-img-accent"></div>
+            </div>
+            <div class="about-text">
+                <p class="section-label reveal-left">— Sobre mim</p>
+                <h2 class="about-title reveal-left" style="--d:0.1s">Capturo<br /><em>silêncios</em><br />visuais</h2>
+                <p class="about-desc reveal-left" style="--d:0.2s">
+                    Com mais de uma década dedicada à fotografia de autor, meu trabalho orbita entre o
+                    documental e o contemplativo. Cada imagem é construída a partir da escuta do espaço,
+                    da paciência diante da luz e da crença de que o ordinário carrega beleza extraordinária.
+                </p>
+                <div class="about-stats reveal-left" style="--d:0.3s">
+                    <div class="stat">
+                        <span class="stat-num" data-target="350">0</span>
+                        <span class="stat-unit">+</span>
+                        <p class="stat-label">Projetos</p>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-target="12">0</span>
+                        <span class="stat-unit">anos</span>
+                        <p class="stat-label">Experiência</p>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-target="28">0</span>
+                        <span class="stat-unit">países</span>
+                        <p class="stat-label">Visitados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== GALERIA ===================== -->
+    <section id="gallery">
+        <div class="section-header">
+            <p class="section-label reveal-up">— Trabalhos recentes</p>
+            <h2 class="section-title reveal-up" style="--d:0.1s">Galeria</h2>
+        </div>
+        <div class="gallery-filters reveal-up" style="--d:0.2s">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="landscape">Paisagem</button>
+            <button class="filter-btn" data-filter="portrait">Retrato</button>
+            <button class="filter-btn" data-filter="urban">Urbano</button>
+            <button class="filter-btn" data-filter="nature">Natureza</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- ===================== LIGHTBOX ===================== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">✕</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Anterior">‹</button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Próxima">›</button>
+        <div class="lightbox-img-wrap">
+            <img src="" alt="" id="lightboxImg" />
+        </div>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- ===================== MARQUEE ===================== -->
+    <div class="marquee-section" aria-hidden="true">
+        <div class="marquee-track">
+            <span>Fotografia de autor</span><span>·</span>
+            <span>Paisagismo</span><span>·</span>
+            <span>Retrato</span><span>·</span>
+            <span>Documental</span><span>·</span>
+            <span>Editorial</span><span>·</span>
+            <span>Fine Art</span><span>·</span>
+            <span>Fotografia de autor</span><span>·</span>
+            <span>Paisagismo</span><span>·</span>
+            <span>Retrato</span><span>·</span>
+            <span>Documental</span><span>·</span>
+            <span>Editorial</span><span>·</span>
+            <span>Fine Art</span><span>·</span>
+        </div>
+    </div>
+
+    <!-- ===================== ÁLBUNS ===================== -->
+    <section id="albums">
+        <div class="section-header">
+            <p class="section-label reveal-up">— Coleções</p>
+            <h2 class="section-title reveal-up" style="--d:0.1s">Álbuns</h2>
+            <p class="section-desc reveal-up" style="--d:0.2s">Séries fotográficas organizadas por tema e projeto</p>
+        </div>
+        <div class="albums-grid" id="albumsGrid"></div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section id="contact">
+        <div class="contact-inner">
+            <div class="contact-text">
+                <p class="section-label reveal-up">— Vamos trabalhar juntos</p>
+                <h2 class="contact-title reveal-up" style="--d:0.1s">Tem um<br /><em>projeto</em><br />em mente?</h2>
+                <div class="contact-info reveal-up" style="--d:0.2s">
+                    <a href="mailto:gilmarjoliveira@gmail.com" class="contact-link">gilmarjoliveira@gmail.com</a>
+                    <a href="tel:+55 21 96948-6546" class="contact-link">+55 21 96948-6546</a>
+                </div>
+                <div class="contact-social reveal-up" style="--d:0.3s">
+                    <a href="https://www.instagram.com/gilmar_oliv/" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Behance</a>
+                    <a href="https://www.linkedin.com/in/gilmar-oliveira-089903119/" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+            <form class="contact-form reveal-right" id="contactForm" novalidate>
+                <div class="form-group">
+                    <input type="text" id="name" placeholder=" " required />
+                    <label for="name">Seu nome</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder=" " required />
+                    <label for="email">Seu e-mail</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="4" placeholder=" " required></textarea>
+                    <label for="message">Sua mensagem</label>
+                </div>
+                <button type="submit" class="form-submit">
+                    <span>Enviar mensagem</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <a href="#hero" class="footer-logo-link" aria-label="Topo">
+                <img src="images/Logo White.png" alt="Lumina" class="logo logo--footer" />
+            </a>
+            <p class="footer-copy">
+                © 2025
+                <img src="IMAGEM" alt="Gilmar J. Oliveira" class="logo logo--footer-inline" />Fotografia. Todos os
+                direitos reservados.
+            </p>
+            <p class="footer-credit">
+                Design & Dev — <a href="https://github.com/alvesmaciel" target="_blank">Maciel</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
